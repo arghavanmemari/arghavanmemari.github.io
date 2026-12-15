@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Arghavan Memari — B.Sc. Student in Electrical Engineering (Digital Systems) at Shahid Beheshti University. Portfolio covering embedded systems, digital logic, FPGA design, DSP, and control.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arghavan Memari — Electrical Engineering Portfolio">
+  <meta property="og:description" content="B.Sc. Student in Electrical Engineering (Digital Systems) at Shahid Beheshti University. Portfolio covering embedded systems, digital logic, FPGA design, DSP, and control.">
+  <meta property="og:url" content="https://arghavanmemari.github.io/">
   <title>Arghavan Memari</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -102,66 +107,111 @@
             <article class="row-item project-row">
               <img class="project-thumb" src="assets/projects/stm32-water-tank.png" alt="STM32-Based Water Tank Control System schematic" width="148" height="98" loading="lazy" decoding="async">
               <div class="project-body">
-                <h3 class="row-title">STM32-Based Water Tank Control System</h3>
+                <h3 class="row-title">
+                  <a href="https://github.com/arghavanmemari/STM32-Water-Tank-Control-System" target="_blank" rel="noopener noreferrer">STM32-Based Water Tank Control System</a>
+                </h3>
                 <p class="project-desc">
-                  Embedded water-level and temperature control system built on STM32F103C8 (Embedded C / HAL), simulated in Proteus 8.
+                  Embedded water-level and temperature control system on STM32F103C8 (Embedded C / HAL) integrating ADC, PWM, EXTI, RTC, and UART in Proteus 8.
                 </p>
-                <a class="project-link" href="https://github.com/arghavanmemari/STM32-Water-Tank-Control-System" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/arghavanmemari/STM32-Water-Tank-Control-System" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                  <span class="link-sep" aria-hidden="true">&middot;</span>
+                  <a class="project-link" href="https://github.com/arghavanmemari/STM32-Water-Tank-Control-System/blob/main/video/dig.wmv" target="_blank" rel="noopener noreferrer">Demo Video &#8599;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="row-item project-row">
+              <img class="project-thumb" src="assets/projects/dsp-matlab-simulink.png" alt="Digital Signal Processing Simulink filter realization diagram" width="148" height="98" loading="lazy" decoding="async">
+              <div class="project-body">
+                <h3 class="row-title">
+                  <a href="https://github.com/arghavanmemari/DSP-Matlab-Simulink" target="_blank" rel="noopener noreferrer">Digital Signal Processing (MATLAB &amp; Simulink)</a>
+                </h3>
+                <p class="project-desc">
+                  MATLAB and Simulink implementations covering anti-aliasing and ZOH reconstruction, TDOA and DTMF decoding, STFT speech separation, FIR/IIR filter design, and EEG rhythm feature extraction and classification.
+                </p>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/arghavanmemari/DSP-Matlab-Simulink" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                </div>
               </div>
             </article>
 
             <article class="row-item project-row">
               <img class="project-thumb" src="assets/projects/esp32-smart-home.jpg" alt="ESP32 Smart Home LED Control prototype model" width="148" height="98" loading="lazy" decoding="async">
               <div class="project-body">
-                <h3 class="row-title">ESP32 Smart Home LED Control</h3>
+                <h3 class="row-title">
+                  <a href="https://github.com/arghavanmemari/ESP32-Smart-Home-LED-Control" target="_blank" rel="noopener noreferrer">ESP32 Smart Home LED Control</a>
+                </h3>
                 <p class="project-desc">
                   Wi-Fi Access Point LED controller on ESP32 serving an embedded web interface (/toggle, /status) over GPIO pins 25, 26, 27, and 14.
                 </p>
-                <a class="project-link" href="https://github.com/arghavanmemari/ESP32-Smart-Home-LED-Control" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/arghavanmemari/ESP32-Smart-Home-LED-Control" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                </div>
               </div>
             </article>
 
             <article class="row-item project-row">
               <img class="project-thumb" src="assets/projects/bjt-h-bridge.jpeg" alt="BJT H-Bridge Motor Driver assembled PCB" width="148" height="98" loading="lazy" decoding="async">
               <div class="project-body">
-                <h3 class="row-title">BJT H-Bridge Motor Driver</h3>
+                <h3 class="row-title">
+                  <a href="https://github.com/arghavanmemari/BJT-H-Bridge-Motor-Driver" target="_blank" rel="noopener noreferrer">BJT H-Bridge Motor Driver</a>
+                </h3>
                 <p class="project-desc">
                   Discrete BJT H-bridge bidirectional DC motor driver circuit and assembled PCB implementation.
                 </p>
-                <a class="project-link" href="https://github.com/arghavanmemari/BJT-H-Bridge-Motor-Driver" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/arghavanmemari/BJT-H-Bridge-Motor-Driver" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                </div>
               </div>
             </article>
 
             <article class="row-item project-row">
               <img class="project-thumb" src="assets/projects/ne555-pulse-counter.png" alt="NE555 Digital Pulse Counter breadboard circuit" width="148" height="98" loading="lazy" decoding="async">
               <div class="project-body">
-                <h3 class="row-title">NE555 Digital Pulse Counter</h3>
+                <h3 class="row-title">
+                  <a href="https://github.com/arghavanmemari/NE555-Digital-Pulse-Counter" target="_blank" rel="noopener noreferrer">NE555 Digital Pulse Counter</a>
+                </h3>
                 <p class="project-desc">
                   Hardware digital pulse counter combining an NE555 astable timer, AND gating, CD4026 counters, and 7-segment displays.
                 </p>
-                <a class="project-link" href="https://github.com/arghavanmemari/NE555-Digital-Pulse-Counter" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/arghavanmemari/NE555-Digital-Pulse-Counter" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                  <span class="link-sep" aria-hidden="true">&middot;</span>
+                  <a class="project-link" href="https://github.com/arghavanmemari/NE555-Digital-Pulse-Counter/blob/main/Simulation/Simulation_Result.mp4" target="_blank" rel="noopener noreferrer">Demo Video &#8599;</a>
+                </div>
               </div>
             </article>
 
             <article class="row-item project-row">
               <img class="project-thumb" src="assets/projects/shift-unit-hardware.jpg" alt="8-Bit Arithmetic Shift Unit breadboard hardware" width="148" height="98" loading="lazy" decoding="async">
               <div class="project-body">
-                <h3 class="row-title">8-Bit Arithmetic Shift Unit</h3>
+                <h3 class="row-title">
+                  <a href="https://github.com/arghavanmemari/8-Bit-Arithmetic-Shift-Unit" target="_blank" rel="noopener noreferrer">8-Bit Arithmetic Shift Unit</a>
+                </h3>
                 <p class="project-desc">
                   Multi-mode 8-bit arithmetic and shift logic unit built with discrete 74LS TTL ICs and verified in Proteus.
                 </p>
-                <a class="project-link" href="https://github.com/arghavanmemari/8-Bit-Arithmetic-Shift-Unit" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/arghavanmemari/8-Bit-Arithmetic-Shift-Unit" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                  <span class="link-sep" aria-hidden="true">&middot;</span>
+                  <a class="project-link" href="https://github.com/arghavanmemari/8-Bit-Arithmetic-Shift-Unit/blob/main/demo/8-bit-arithmetic-shift-unit-demo.mp4" target="_blank" rel="noopener noreferrer">Demo Video &#8599;</a>
+                </div>
               </div>
             </article>
 
             <article class="row-item project-row">
               <img class="project-thumb" src="assets/projects/opamp-schematic.png" alt="Op-Amp Differential Amplifier LTspice schematic" width="148" height="98" loading="lazy" decoding="async">
               <div class="project-body">
-                <h3 class="row-title">Op-Amp Differential Amplifier System Analysis</h3>
+                <h3 class="row-title">
+                  <a href="https://github.com/arghavanmemari/OpAmp-Differential-Amplifier-System-Analysis" target="_blank" rel="noopener noreferrer">Op-Amp Differential Amplifier System Analysis</a>
+                </h3>
                 <p class="project-desc">
                   Time-domain transient analysis of an active differential amplifier stage simulated in LTspice.
                 </p>
-                <a class="project-link" href="https://github.com/arghavanmemari/OpAmp-Differential-Amplifier-System-Analysis" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/arghavanmemari/OpAmp-Differential-Amplifier-System-Analysis" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                </div>
               </div>
             </article>
           </div>
@@ -203,7 +253,7 @@
             <li><strong>Digital &amp; FPGA:</strong> VHDL, Xilinx Vivado, Digital Circuit Design, CMOS / IC Fundamentals</li>
             <li><strong>Embedded &amp; Microcontrollers:</strong> Embedded C, STM32, ESP32, Arduino, Raspberry Pi, Orange Pi, Node-RED / Node.js</li>
             <li><strong>Control &amp; Signal Processing:</strong> Digital Signal Processing (DSP), Control Systems &amp; PID Design</li>
-            <li><strong>Simulation &amp; Analysis:</strong> LTspice, PSpice, Proteus, MATLAB</li>
+            <li><strong>Simulation &amp; Analysis:</strong> LTspice, PSpice, Proteus, MATLAB &amp; Simulink</li>
             <li><strong>Programming &amp; Tools:</strong> C, C++, Linux &amp; Bash Scripting, Git &amp; GitHub</li>
           </ul>
         </div>

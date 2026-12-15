@@ -352,16 +352,44 @@ main {
   min-width: 0;
 }
 
+.project-body .row-title a {
+  color: var(--text);
+  transition: color 0.15s ease;
+}
+
+.project-body .row-title a:hover,
+.project-body .row-title a:focus,
+.project-body .row-title a:focus-visible,
+.project-body .row-title a:active {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  outline: none;
+}
+
 .project-desc {
   margin: 0.35rem 0 0.45rem;
   font-size: 0.93rem;
   color: var(--text-secondary);
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.55rem;
+}
+
 .project-link {
   display: inline-block;
   font-size: 0.89rem;
   font-weight: 500;
+}
+
+.link-sep {
+  color: var(--text-muted);
+  font-size: 0.89rem;
+  user-select: none;
 }
 
 .subsection-heading {
