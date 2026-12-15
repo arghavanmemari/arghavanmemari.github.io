@@ -161,6 +161,15 @@ main {
   color: var(--text-secondary);
 }
 
+.subtitle-line {
+  display: block;
+}
+
+.subtitle-line + .subtitle-line {
+  margin-top: 0.15rem;
+  color: var(--text-muted);
+}
+
 .about-bio {
   margin: 0 0 0.95rem;
   color: var(--text);
