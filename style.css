@@ -205,11 +205,15 @@ main {
 }
 
 /* About Section */
-.about-header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1.5rem;
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 122px;
+  gap: 1.25rem 1.75rem;
+  align-items: start;
+}
+
+.about-text {
+  min-width: 0;
 }
 
 .about-name {
@@ -262,15 +266,15 @@ main {
   font-weight: 500;
 }
 
-/* Optional profile photo — uncomment the HTML snippet in index.html when ready
 .profile-photo {
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
+  display: block;
+  width: 122px;
+  height: 178px;
+  margin-top: 0.15rem;
+  border-radius: 8px;
   object-fit: cover;
-  flex-shrink: 0;
+  object-position: center 22%;
 }
-*/
 
 /* Borderless Rows with Subtle Horizontal Dividers */
 .row-list {
@@ -453,6 +457,16 @@ main {
     grid-template-columns: 120px 1fr;
     gap: 0.75rem 1.5rem;
   }
+
+  .about-layout {
+    grid-template-columns: 1fr 112px;
+    gap: 1rem 1.35rem;
+  }
+
+  .profile-photo {
+    width: 112px;
+    height: 164px;
+  }
 }
 
 @media (max-width: 720px) {
@@ -469,10 +483,6 @@ main {
 
   .nav-links {
     gap: 0.35rem 1.1rem;
-  }
-
-  .about-header {
-    flex-wrap: wrap;
   }
 
   .row-date {
@@ -501,6 +511,18 @@ main {
 }
 
 @media (max-width: 540px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .profile-photo {
+    order: -1;
+    width: 104px;
+    height: 152px;
+    margin-top: 0;
+  }
+
   .project-row {
     grid-template-columns: 1fr;
     gap: 0.75rem;
