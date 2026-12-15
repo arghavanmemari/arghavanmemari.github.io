@@ -1,20 +1,13 @@
 # arghavanmemari.github.io
 
-Personal portfolio and resume website for **Arghavan Memari**, built with plain HTML and CSS so it can be hosted directly on **GitHub Pages** without any build tools.
+Personal portfolio website for **Arghavan Memari**, built with plain HTML and CSS for direct hosting on **GitHub Pages**.
 
 ## Files
 
-- `index.html` — Page structure and content (intro, skills, 6 featured GitHub projects, education/experience, and contact links)
-- `style.css` — Responsive layout and print-friendly resume styling
+- `index.html` — Two-column academic/engineering layout (`About`, `Experience`, `Projects`, `Skills`)
+- `style.css` — Borderless minimal styling on `#fafaf9` with responsive mobile and print support
+- `assets/projects/` — Project thumbnail images used in the `Projects` section
 
-## How to Customize
+## Profile Photo
 
-Open `index.html` and search for `class="placeholder"` (or `EDIT:` comments) to fill in:
-
-- University name, degree, and graduation dates
-- Lab, club, or internship experience
-- Contact email and LinkedIn profile link
-
-## Local Preview
-
-Open `index.html` directly in any web browser, or serve the folder locally with any static HTTP server.
+To add a profile photo later, place an image at `assets/profile.jpg`, uncomment the `<img>` block in `index.html`, and uncomment the `.profile-photo` rule in `style.css`.
