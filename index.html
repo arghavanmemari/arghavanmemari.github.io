@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arghavan Memari — Electrical &amp; Embedded Systems student portfolio and resume showcasing STM32, ESP32, PCB design, digital logic, and circuit simulation projects.">
+  <title>Arghavan Memari — Embedded Systems &amp; Hardware Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top">Arghavan Memari</a>
+      <ul class="nav-links">
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Education &amp; Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header / Intro -->
+  <header id="top" class="hero">
+    <div class="container">
+      <p class="hero-eyebrow">Electrical &amp; Embedded Systems Student</p>
+      <h1>Arghavan Memari</h1>
+      <p class="hero-intro">
+        I am an electrical and embedded systems student interested in hardware design,
+        microcontrollers, and robotics. Most of my hands-on work focuses on turning
+        coursework concepts into working circuits, schematics, PCBs, and embedded C
+        firmware—from Proteus and LTspice simulations to breadboard and soldered prototypes.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-secondary" href="https://github.com/arghavanmemari" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a class="btn btn-secondary" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Skills & Tools -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <p class="section-subtitle">
+        Core technologies and software tools I use in coursework and hardware projects.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Microcontrollers &amp; Firmware</h3>
+          <ul class="tag-list">
+            <li class="tag tag-accent">Embedded C</li>
+            <li class="tag">STM32</li>
+            <li class="tag">ESP32</li>
+            <li class="tag">Arduino</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Hardware &amp; Circuit Simulation</h3>
+          <ul class="tag-list">
+            <li class="tag tag-accent">Digital/Analog Circuit Design</li>
+            <li class="tag">Altium Designer</li>
+            <li class="tag">Proteus</li>
+            <li class="tag">LTspice</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Development Environment</h3>
+          <ul class="tag-list">
+            <li class="tag">Linux/Bash</li>
+            <li class="tag">Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">
+        Selected university and lab projects covering microcontrollers, PCB layout, digital logic, and circuit analysis.
+      </p>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div>
+            <h3>
+              <a href="https://github.com/arghavanmemari/STM32-Water-Tank-Control-System" target="_blank" rel="noopener noreferrer">
+                STM32 Water Tank Control System
+              </a>
+            </h3>
+            <p class="project-desc">
+              Closed-loop water level and temperature controller on an STM32F103C8 in Embedded C (STM32 HAL). Reads an HC-SR04 ultrasonic sensor and LM35 temperature sensor, drives a pump and heater via PWM through an L298 driver, and displays status/menus on a 20x4 LCD with a 4x4 keypad, RTC, and UART output in Proteus.
+            </p>
+          </div>
+          <div class="project-footer">
+            <ul class="tag-list">
+              <li class="tag">STM32</li>
+              <li class="tag">Embedded C</li>
+              <li class="tag">Proteus</li>
+            </ul>
+            <a class="project-link" href="https://github.com/arghavanmemari/STM32-Water-Tank-Control-System" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div>
+            <h3>
+              <a href="https://github.com/arghavanmemari/ESP32-Smart-Home-LED-Control" target="_blank" rel="noopener noreferrer">
+                ESP32 Smart Home LED Control
+              </a>
+            </h3>
+            <p class="project-desc">
+              Four-channel smart lighting prototype built inside a wooden house model using an ESP32. The board creates its own Wi-Fi Access Point and hosts a lightweight web UI (192.168.4.1) so users can toggle four GPIO-connected LEDs from a phone or PC browser.
+            </p>
+          </div>
+          <div class="project-footer">
+            <ul class="tag-list">
+              <li class="tag">ESP32</li>
+              <li class="tag">Arduino</li>
+              <li class="tag">Wi-Fi Web Server</li>
+            </ul>
+            <a class="project-link" href="https://github.com/arghavanmemari/ESP32-Smart-Home-LED-Control" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div>
+            <h3>
+              <a href="https://github.com/arghavanmemari/BJT-H-Bridge-Motor-Driver" target="_blank" rel="noopener noreferrer">
+                BJT H-Bridge Motor Driver
+              </a>
+            </h3>
+            <p class="project-desc">
+              Discrete BJT H-bridge DC motor driver for bidirectional motor rotation using four transistors, flyback protection diodes, base resistors, screw terminals, and a direction switch. Designed from schematic to 2-layer PCB in Altium Designer and assembled as a working board.
+            </p>
+          </div>
+          <div class="project-footer">
+            <ul class="tag-list">
+              <li class="tag">Altium Designer</li>
+              <li class="tag">PCB Design</li>
+              <li class="tag">BJT Switching</li>
+            </ul>
+            <a class="project-link" href="https://github.com/arghavanmemari/BJT-H-Bridge-Motor-Driver" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div>
+            <h3>
+              <a href="https://github.com/arghavanmemari/NE555-Digital-Pulse-Counter" target="_blank" rel="noopener noreferrer">
+                NE555 Digital Pulse Counter
+              </a>
+            </h3>
+            <p class="project-desc">
+              Digital pulse counter combining an astable NE555 clock generator, an AND-gate control stage, and cascaded CD4026 decade counter/driver ICs connected to 7-segment displays. Simulated in Proteus and wired on a 3-digit breadboard prototype.
+            </p>
+          </div>
+          <div class="project-footer">
+            <ul class="tag-list">
+              <li class="tag">Digital Logic</li>
+              <li class="tag">NE555 / CD4026</li>
+              <li class="tag">Proteus</li>
+            </ul>
+            <a class="project-link" href="https://github.com/arghavanmemari/NE555-Digital-Pulse-Counter" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card">
+          <div>
+            <h3>
+              <a href="https://github.com/arghavanmemari/8-Bit-Arithmetic-Shift-Unit" target="_blank" rel="noopener noreferrer">
+                8-Bit Arithmetic Shift Unit
+              </a>
+            </h3>
+            <p class="project-desc">
+              8-bit digital arithmetic and shift unit implemented with 74LS-series TTL ICs (74LS283 adders, 74LS86 XOR gates, 74LS194 universal shift registers, 74LS157 multiplexers, and a 74LS139 decoder) supporting addition, subtraction, and left/right shifts in Proteus and on breadboards.
+            </p>
+          </div>
+          <div class="project-footer">
+            <ul class="tag-list">
+              <li class="tag">TTL Logic</li>
+              <li class="tag">74LS Series</li>
+              <li class="tag">Proteus</li>
+            </ul>
+            <a class="project-link" href="https://github.com/arghavanmemari/8-Bit-Arithmetic-Shift-Unit" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card">
+          <div>
+            <h3>
+              <a href="https://github.com/arghavanmemari/OpAmp-Differential-Amplifier-System-Analysis" target="_blank" rel="noopener noreferrer">
+                Op-Amp Differential Amplifier System Analysis
+              </a>
+            </h3>
+            <p class="project-desc">
+              Circuit and system analysis of an operational amplifier and RLC network in LTspice. Covers zero-input, step, impulse, and sinusoidal steady-state responses along with input impedance, input current, and load capacitor power measurements.
+            </p>
+          </div>
+          <div class="project-footer">
+            <ul class="tag-list">
+              <li class="tag">LTspice</li>
+              <li class="tag">Analog Analysis</li>
+              <li class="tag">RLC &amp; Op-Amp</li>
+            </ul>
+            <a class="project-link" href="https://github.com/arghavanmemari/OpAmp-Differential-Amplifier-System-Analysis" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education & Experience (EDIT placeholders below) -->
+    <section id="resume" class="section">
+      <h2 class="section-title">Education &amp; Experience</h2>
+      <p class="section-subtitle">
+        Update the highlighted placeholders in <code>index.html</code> with your university, dates, and activities.
+      </p>
+
+      <div class="resume-grid">
+        <!-- EDIT: Replace placeholders with your actual university details -->
+        <div class="card">
+          <h3>B.Sc. in Electrical Engineering <span class="placeholder">[or Computer/Control Engineering]</span></h3>
+          <p class="meta">
+            <span class="placeholder">[Your University Name]</span> &middot;
+            <span class="placeholder">[Start Year – Expected Graduation Year]</span>
+          </p>
+          <ul class="clean-list">
+            <li>Relevant coursework: Microcontrollers, Digital Logic Design, Electronic Circuits, Electric Circuits, PCB Design.</li>
+            <li><span class="placeholder">[Optional: Add focus area, robotics lab, or GPA if you wish]</span></li>
+          </ul>
+        </div>
+
+        <!-- EDIT: Replace placeholders with lab work, TA roles, or student clubs -->
+        <div class="card">
+          <h3>Experience &amp; Lab Projects</h3>
+          <p class="meta">
+            <span class="placeholder">[Role, e.g., Student Robotics Member / Lab Assistant]</span> &middot;
+            <span class="placeholder">[Dates]</span>
+          </p>
+          <ul class="clean-list">
+            <li>Built and tested microcontroller firmware, TTL digital circuits, and custom single/two-layer PCBs in team lab projects.</li>
+            <li><span class="placeholder">[Add any internships, teaching assistantships, or competitions here]</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact (EDIT email and LinkedIn placeholders below) -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">
+        Feel free to reach out or explore my project files on GitHub.
+      </p>
+
+      <ul class="contact-list">
+        <li class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">
+            <a href="https://github.com/arghavanmemari" target="_blank" rel="noopener noreferrer">
+              github.com/arghavanmemari
+            </a>
+          </span>
+        </li>
+
+        <!-- EDIT: Replace with your preferred public contact email -->
+        <li class="contact-item">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">
+            <span class="placeholder">[your.email@example.com]</span>
+          </span>
+        </li>
+
+        <!-- EDIT: Replace with your LinkedIn profile URL -->
+        <li class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">
+            <span class="placeholder">[linkedin.com/in/your-profile]</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Arghavan Memari</span>
+      <span>Built with plain HTML &amp; CSS for GitHub Pages</span>
+    </div>
+  </footer>
+</body>
+</html>
